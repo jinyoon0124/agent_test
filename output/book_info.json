@@ -1,0 +1,85 @@
+{
+  "celebrity": "폴 토마스 앤더슨",
+  "celebrity_reason": "골든글로브 감독상/각본상 수상",
+  "books": [
+    {
+      "title": "화이트 노이즈",
+      "author": "돈 드릴로 (지은이), 강미숙 (옮긴이)",
+      "publisher": "창비",
+      "cover_path": "output/covers/book1.jpg",
+      "summary": "거대 테크놀로지 시대, 통제 불능의 인간문명을 날카롭게 비판한 블랙유머 소설",
+      "isbn": "9788936479176",
+      "aladin": {
+        "cover": "https://image.aladin.co.kr/product/30460/79/cover200/8936479172_1.jpg",
+        "coverLarge": "https://image.aladin.co.kr/product/30460/79/cover200/8936479172_1.jpg",
+        "description": "2022년 넷플릭스 오리지널 무비 최대 화제작으로 12월 30일 전세계 공개를 앞두고 있는 영화 「화이트 노이즈」의 원작소설. 거대해진 테크놀로지와 더이상 이를 통제하지 못하게 된 인간문명의 어리석음을 날카로운 블랙유머로 통렬하게 비판한 작품이다.",
+        "pubDate": "2022-11-10",
+        "priceStandard": 18000
+      }
+    },
+    {
+      "title": "힐 하우스의 유령",
+      "author": "셜리 잭슨 (지은이), 김시현 (옮긴이)",
+      "publisher": "엘릭시르",
+      "cover_path": "output/covers/book2.jpg",
+      "summary": "안전해야 할 집이 공포가 되는 순간, 고딕 호러의 걸작",
+      "isbn": "9788954625418",
+      "aladin": {
+        "cover": "https://image.aladin.co.kr/product/4568/5/cover200/895462541x_1.jpg",
+        "coverLarge": "https://image.aladin.co.kr/product/4568/5/cover200/895462541x_1.jpg",
+        "description": "고딕 미스터리의 대가 셜리 잭슨의 대표작으로 손꼽히는 고딕 호러 소설이다. 자의식 과잉과 습관적인 불안에 시달리는 주인공의 자아가 힐 하우스의 초자연 현상 속에서 끝내 파괴되는 과정을 그려 냈으며, 가장 안전한 공간이라고 생각하는 '집'에 대한 관념을 배반하는 수작이다.",
+        "pubDate": "2014-09-05",
+        "priceStandard": 15000
+      }
+    },
+    {
+      "title": "1984",
+      "author": "조지 오웰 (지은이), 정회성 (옮긴이)",
+      "publisher": "민음사",
+      "cover_path": "output/covers/book3.jpg",
+      "summary": "절대 권력의 절대 부패를 탁월하게 형상화한 디스토피아 소설의 고전",
+      "isbn": "9788937460777",
+      "aladin": {
+        "cover": "https://image.aladin.co.kr/product/41/89/cover200/s122531356_2.jpg",
+        "coverLarge": "https://image.aladin.co.kr/product/41/89/cover200/s122531356_2.jpg",
+        "description": "민음사에서 조지 오웰 탄생 100주년을 맞아 그의 대표작 <1984>를 새롭게 펴냈다. <1984>는 널리 알려진 바와 같이 전체주의를 비판하는 디스토피아 소설로, 날카로운 풍자와 정치적 함의로 유명하다. '절대 권력은 절대 부패한다'는 명언을 탁월하게 형상화한 작품.",
+        "pubDate": "2003-06-16",
+        "priceStandard": 11000
+      }
+    },
+    {
+      "title": "브이.",
+      "author": "토머스 핀천 (지은이), 설순봉 (옮긴이)",
+      "publisher": "민음사",
+      "cover_path": "output/covers/book4.jpg",
+      "summary": "서구 문명의 몰락을 포스트모던한 시각으로 그려낸 미국 문학의 이정표",
+      "isbn": "9788937472787",
+      "aladin": {
+        "cover": "https://image.aladin.co.kr/product/24405/55/cover200/8937472783_1.jpg",
+        "coverLarge": "https://image.aladin.co.kr/product/24405/55/cover200/8937472783_1.jpg",
+        "description": "포스트모더니즘 소설의 극치를 보여 주며 미국 문학이 가야 할 길을 열었다는 평가를 받는 거장 토머스 핀천의 대표작. 서구 문명의 몰락과 인류 문명의 위기를 포스트모던한 시각과 기법으로 묘사해 낸 이 작품은 1963년에 출간되어 윌리엄 포크너 문학상을 수상했다.",
+        "pubDate": "2020-06-30",
+        "priceStandard": 27000
+      }
+    },
+    {
+      "title": "제49호 품목의 경매",
+      "author": "토머스 핀천 (지은이), 김성곤 (옮긴이)",
+      "publisher": "민음사",
+      "cover_path": "output/covers/book5.jpg",
+      "summary": "무수한 상징과 해석이 가능한, 핀천의 포스트모던 소설 입문작",
+      "isbn": "9788937461477",
+      "aladin": {
+        "cover": "https://image.aladin.co.kr/product/93/48/cover200/8937461471_3.jpg",
+        "coverLarge": "https://image.aladin.co.kr/product/93/48/cover200/8937461471_3.jpg",
+        "description": "난해하기로 유명한 토머스 핀천의 작품 중 드물게 분량이 짧고 쉽게 읽힌다. 하지만 '열림의 미학'이라는 포스트모더니즘적 미덕을 충실히 따르고 있는 소설인 만큼, 무수한 상징의 발견과 여러 갈래의 해석이 가능하다. 출간되었을 당시인 1966년, 진보주의 시대를 살아가던 미국 대학생들을 매료시키며, '트리스테로'라는 단어와 지하 우편제도의 상징인 '약음기가 달린 나팔' 그림을 유행시키기도 했다.",
+        "pubDate": "2007-06-25",
+        "priceStandard": 13000
+      }
+    }
+  ],
+  "book_count": 5,
+  "status": "success",
+  "collection_date": "2026-01-18",
+  "note": "폴 토마스 앤더슨이 영향받은 작가들의 대표작 5권. 알라딘 API로 수집한 상세 정보와 표지 이미지 포함."
+}

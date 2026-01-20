@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1080, height=1350">
+    <title>Book Slide</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 1080px;
+            height: 1350px;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            width: 1080px;
+            height: 1350px;
+            background:
+                radial-gradient(ellipse at 50% 50%, rgba(30, 30, 60, 0.3) 0%, transparent 50%),
+                linear-gradient(180deg, #0a0a0a 0%, #0d0d0d 30%, #121220 70%, #1a1a2e 100%);
+            display: flex;
+            /* 최소 여백 */
+            padding: 30px 30px;
+        }
+
+        .content {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* 책 표지 영역: 42% */
+        .book-cover-area {
+            flex: 0 0 42%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            perspective: 1500px;
+        }
+
+        .book-3d {
+            position: relative;
+            transform-style: preserve-3d;
+            transform: rotateY(-15deg);
+        }
+
+        /* 책 표지: 최대 크기 */
+        .book-cover {
+            width: 420px;
+            height: 630px;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow:
+                30px 30px 60px rgba(0, 0, 0, 0.6),
+                15px 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        /* 책 측면 */
+        .book-spine {
+            position: absolute;
+            top: 0;
+            right: -35px;
+            width: 35px;
+            height: 630px;
+            background: linear-gradient(90deg, #3a3a3a 0%, #282828 50%, #1a1a1a 100%);
+            transform: rotateY(90deg);
+            transform-origin: left center;
+            border-radius: 0 3px 3px 0;
+        }
+
+        /* 바닥 그림자 */
+        .book-shadow {
+            position: absolute;
+            bottom: -35px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 380px;
+            height: 60px;
+            background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 75%);
+            filter: blur(18px);
+            border-radius: 50%;
+        }
+
+        /* 텍스트 영역: 58% */
+        .text-area {
+            flex: 0 0 58%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 30px;
+            padding-right: 20px;
+        }
+
+        /* 번호 */
+        .book-number {
+            font-size: 140px;
+            font-weight: 700;
+            color: #FFD700;
+            line-height: 1;
+            margin-bottom: 36px;
+            /* glow 없이 깔끔하게 */
+        }
+
+        /* 제목 */
+        .book-title {
+            font-size: 64px;
+            font-weight: 700;
+            color: #FFFFFF;
+            line-height: 1.2;
+            margin-bottom: 28px;
+            word-break: keep-all;
+        }
+
+        /* 저자 */
+        .book-author {
+            font-size: 40px;
+            font-weight: 500;
+            color: #9CA3AF;
+            margin-bottom: 48px;
+        }
+
+        /* 요약 */
+        .book-summary {
+            font-size: 40px;
+            font-weight: 400;
+            color: #E5E7EB;
+            line-height: 1.45;
+            word-break: keep-all;
+        }
+
+        /* 테마: midnight_gold */
+        .theme-midnight_gold .book-number {
+            color: #FFD700;
+        }
+
+        /* 테마: deep_ocean */
+        .theme-deep_ocean {
+            background:
+                radial-gradient(ellipse at 50% 50%, rgba(20, 60, 100, 0.3) 0%, transparent 50%),
+                linear-gradient(180deg, #0A1628 0%, #0d1a30 30%, #112240 70%, #1a3050 100%);
+        }
+        .theme-deep_ocean .book-number {
+            color: #4FC3F7;
+        }
+
+        /* 테마: royal_purple */
+        .theme-royal_purple {
+            background:
+                radial-gradient(ellipse at 50% 50%, rgba(60, 30, 90, 0.3) 0%, transparent 50%),
+                linear-gradient(180deg, #1A0A2E 0%, #1f0d38 30%, #2a1548 70%, #351d58 100%);
+        }
+        .theme-royal_purple .book-number {
+            color: #BB86FC;
+        }
+
+        /* 테마: forest_night */
+        .theme-forest_night {
+            background:
+                radial-gradient(ellipse at 50% 50%, rgba(30, 60, 30, 0.3) 0%, transparent 50%),
+                linear-gradient(180deg, #0D1A0D 0%, #0f1f0f 30%, #142814 70%, #1a321a 100%);
+        }
+        .theme-forest_night .book-number {
+            color: #4ADE80;
+        }
+    </style>
+</head>
+<body>
+    <div class="container theme-{{THEME}}">
+        <div class="content">
+            <div class="book-cover-area">
+                <div class="book-3d">
+                    <img class="book-cover" src="{{COVER_URL}}" alt="책 표지">
+                    <div class="book-spine"></div>
+                    <div class="book-shadow"></div>
+                </div>
+            </div>
+            <div class="text-area">
+                <div class="book-number">{{NUMBER}}</div>
+                <h1 class="book-title">{{TITLE}}</h1>
+                <p class="book-author">{{AUTHOR}}</p>
+                <p class="book-summary">{{SUMMARY}}</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

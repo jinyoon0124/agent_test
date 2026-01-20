@@ -1,0 +1,51 @@
+{
+  "celebrity": "폴 토마스 앤더슨",
+  "celebrity_en": "Paul Thomas Anderson",
+  "books": [
+    {
+      "title": "Inherent Vice",
+      "author": "Thomas Pynchon",
+      "reason": "2014년 영화로 각색. 앤더슨은 Pynchon의 모든 신간을 집중적으로 읽으며, V.는 The Master(2012) 각본 작업에 영감을 줌"
+    },
+    {
+      "title": "Oil!",
+      "author": "Upton Sinclair",
+      "reason": "2007년 영화 'There Will Be Blood'의 원작. 런던에서 향수병에 걸렸을 때 캘리포니아 유전이 그려진 표지에 끌려 구매. 소설의 첫 150페이지만 영화에 반영"
+    },
+    {
+      "title": "Great Granny Webster",
+      "author": "Caroline Blackwood",
+      "reason": "Phantom Thread(2017)의 주요 영감. 영화의 밀폐된 분위기와 어둡게 코믹한 톤에 영향. Alma 캐릭터는 Joan Fontaine과 Caroline Blackwood의 이미지를 교차시켜 만듦"
+    },
+    {
+      "title": "White Noise",
+      "author": "Don DeLillo",
+      "reason": "Emerson College 재학 중 David Foster Wallace 교수 지도 하에 이 작품으로 논문 작성. DeLillo는 앤더슨의 포스트모던 문학적 영향에 중요한 작가"
+    },
+    {
+      "title": "Infinite Jest",
+      "author": "David Foster Wallace",
+      "reason": "앤더슨의 Emerson College 은사 David Foster Wallace의 대표작. 앤더슨은 Wallace를 '사랑에 빠진 첫 번째 선생님'이라고 언급"
+    },
+    {
+      "title": "A Rage in Harlem",
+      "author": "Chester Himes",
+      "reason": "2018 Reddit AMA에서 가장 좋아하는 작가로 Chester Himes 언급. 1940년대 할렘 배경 프로젝트 개발 관심 표명"
+    },
+    {
+      "title": "Appointment in Samarra",
+      "author": "John O'Hara",
+      "reason": "2018 Reddit AMA에서 가장 좋아하는 작가로 John O'Hara 언급. The Master(2012) 작업 시 O'Hara를 포함한 미국 소설가들에게서 주제적 영감을 받음"
+    },
+    {
+      "title": "The Haunting of Hill House",
+      "author": "Shirley Jackson",
+      "reason": "2018 Reddit AMA에서 가장 좋아하는 작가로 Shirley Jackson 언급. Jackson의 Gothic 호러와 심리적 긴장감이 앤더슨의 작품 세계와 공명"
+    },
+    {
+      "title": "1984",
+      "author": "George Orwell",
+      "reason": "2018 Reddit AMA에서 가장 좋아하는 작가로 George Orwell 언급. Orwell의 사회 비평과 권력 구조 분석이 앤더슨의 영화적 주제와 연결"
+    }
+  ]
+}

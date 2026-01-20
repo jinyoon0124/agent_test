@@ -1,0 +1,82 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "celebrity": "폴 토마스 앤더슨",
+      "created_at": "2026-01-18T23:00:33.244234",
+      "books": [
+        {
+          "title": "White Noise",
+          "title_ko": "화이트 노이즈",
+          "author": "Don DeLillo",
+          "author_ko": "돈 드릴로"
+        },
+        {
+          "title": "The Haunting of Hill House",
+          "title_ko": "힐 하우스의 유령",
+          "author": "Shirley Jackson",
+          "author_ko": "셜리 잭슨"
+        },
+        {
+          "title": "1984",
+          "title_ko": "1984",
+          "author": "George Orwell",
+          "author_ko": "조지 오웰"
+        },
+        {
+          "title": "V.",
+          "title_ko": "브이.",
+          "author": "Thomas Pynchon",
+          "author_ko": "토머스 핀천"
+        },
+        {
+          "title": "The Crying of Lot 49",
+          "title_ko": "제49호 품목의 경매",
+          "author": "Thomas Pynchon",
+          "author_ko": "토머스 핀천"
+        }
+      ],
+      "theme": "midnight_gold",
+      "image_count": 7
+    },
+    {
+      "id": 2,
+      "celebrity": "폴 토마스 앤더슨",
+      "created_at": "2026-01-20T19:59:55.984605",
+      "books": [
+        {
+          "title": "화이트 노이즈",
+          "title_ko": "화이트 노이즈",
+          "author": "돈 드릴로 (지은이), 강미숙 (옮긴이)",
+          "author_ko": "돈 드릴로 (지은이), 강미숙 (옮긴이)"
+        },
+        {
+          "title": "힐 하우스의 유령",
+          "title_ko": "힐 하우스의 유령",
+          "author": "셜리 잭슨 (지은이), 김시현 (옮긴이)",
+          "author_ko": "셜리 잭슨 (지은이), 김시현 (옮긴이)"
+        },
+        {
+          "title": "1984",
+          "title_ko": "1984",
+          "author": "조지 오웰 (지은이), 정회성 (옮긴이)",
+          "author_ko": "조지 오웰 (지은이), 정회성 (옮긴이)"
+        },
+        {
+          "title": "브이.",
+          "title_ko": "브이.",
+          "author": "토머스 핀천 (지은이), 설순봉 (옮긴이)",
+          "author_ko": "토머스 핀천 (지은이), 설순봉 (옮긴이)"
+        },
+        {
+          "title": "제49호 품목의 경매",
+          "title_ko": "제49호 품목의 경매",
+          "author": "토머스 핀천 (지은이), 김성곤 (옮긴이)",
+          "author_ko": "토머스 핀천 (지은이), 김성곤 (옮긴이)"
+        }
+      ],
+      "theme": "midnight_gold",
+      "image_count": 7
+    }
+  ]
+}

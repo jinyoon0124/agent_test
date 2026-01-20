@@ -1,0 +1,83 @@
+{
+  "celebrity": "리즈 위더스푼 (Reese Witherspoon)",
+  "celebrity_reason": "2026년 1월 첫 북클럽 선정작으로 로라 데이브의 'The First Time I Saw Him'을 발표하며 독서 커뮤니티에서 화제. 책 추천으로 유명한 인물로, 제니퍼 가너와 함께 발표한 영상이 큰 반응을 얻음. 북클럽을 통해 꾸준히 독서 문화를 선도하고 있음",
+  "books": [
+    {
+      "title": "The First Time I Saw Him",
+      "title_ko": null,
+      "author": "Laura Dave",
+      "reason": "2026년 1월 북클럽 선정작. 2021년 베스트셀러 'The Last Thing He Told Me'의 속편으로, 5년 후 남편 Owen이 재등장하면서 Hannah와 Bailey의 삶이 다시 위험에 처하는 스릴러",
+      "source": "Reese's Book Club 2026년 1월 공식 선정작, Kirkus Reviews 발표"
+    },
+    {
+      "title": "Eleanor Oliphant Is Completely Fine",
+      "title_ko": "엘리너 올리펀트는 완전 괜찮아",
+      "author": "Gail Honeyman",
+      "reason": "2017년 6월 리즈 북클럽 첫 선정작. 베스트셀러 리스트에 85주 동안 머물렀으며, 리즈의 프로덕션 회사 Hello Sunshine이 영화 판권 확보",
+      "source": "Reese's Book Club 2017년 6월 첫 선정작, Wikipedia 및 공식 북클럽"
+    },
+    {
+      "title": "Where the Crawdads Sing",
+      "title_ko": "가재가 노래하는 곳",
+      "author": "Delia Owens",
+      "reason": "70대 생태학자의 데뷔 소설로, 북클럽 선정 후 27주 연속 아마존 베스트셀러 1위. 영화로도 제작됨",
+      "source": "Reese's Book Club 선정작, 한국 언론 보도 및 공식 북클럽"
+    },
+    {
+      "title": "Daisy Jones & The Six",
+      "title_ko": null,
+      "author": "Taylor Jenkins Reid",
+      "reason": "1960년대 후반 LA에서 성장하는 소녀 Daisy의 이야기. 리즈가 극찬한 작품으로 TV 시리즈로 제작됨",
+      "source": "Reese's Book Club 선정작, Hello Sunshine TV 시리즈 제작"
+    },
+    {
+      "title": "Little Fires Everywhere",
+      "title_ko": "작은 불씨들",
+      "author": "Celeste Ng",
+      "reason": "리즈가 '눈물이 날 정도로 감동받았다'고 언급한 작품. Hulu 미니시리즈로 제작되어 리즈가 직접 출연",
+      "source": "Reese's Book Club 선정작, Hulu 미니시리즈 제작"
+    },
+    {
+      "title": "The Last Thing He Told Me",
+      "title_ko": null,
+      "author": "Laura Dave",
+      "reason": "2021년 베스트셀러로 Apple TV+ 시리즈로 제작됨. 남편이 실종되면서 시작되는 미스터리 스릴러",
+      "source": "Reese's Book Club 선정작, Apple TV+ 시리즈 제작"
+    },
+    {
+      "title": "First Lie Wins",
+      "title_ko": null,
+      "author": "Ashley Elston",
+      "reason": "2024년 리즈 북클럽 최고의 책으로 선정된 스릴러 작품",
+      "source": "Reese's Book Club 2024년 베스트 선정작"
+    },
+    {
+      "title": "Tom Lake",
+      "title_ko": null,
+      "author": "Ann Patchett",
+      "reason": "리즈가 추천한 작품으로, 감동적인 스토리로 독자들에게 큰 사랑을 받음",
+      "source": "Reese's Book Club 선정작"
+    },
+    {
+      "title": "Yellowface",
+      "title_ko": null,
+      "author": "R.F. Kuang",
+      "reason": "2024년 선정작으로, 출판 업계의 어두운 면을 다룬 도발적인 작품",
+      "source": "Reese's Book Club 2024년 선정작"
+    },
+    {
+      "title": "Such a Fun Age",
+      "title_ko": null,
+      "author": "Kiley Reid",
+      "reason": "현대 사회의 인종과 계급 문제를 다룬 소설로 리즈가 추천",
+      "source": "Reese's Book Club 선정작"
+    }
+  ],
+  "excluded_books": [],
+  "book_count": 10,
+  "status": "success",
+  "tried_celebrities": [
+    "리즈 위더스푼 (Reese Witherspoon)"
+  ],
+  "timestamp": "2026-01-17"
+}

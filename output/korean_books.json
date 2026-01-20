@@ -1,0 +1,126 @@
+{
+  "celebrity": "폴 토마스 앤더슨",
+  "celebrity_en": "Paul Thomas Anderson",
+  "korean_books": [
+    {
+      "title": "White Noise",
+      "title_ko": "화이트 노이즈",
+      "author": "Don DeLillo",
+      "author_ko": "돈 드릴로",
+      "translator": "강미숙",
+      "publisher": "창비",
+      "reason": "Emerson College 재학 중 David Foster Wallace 교수 지도 하에 이 작품으로 논문 작성. DeLillo는 앤더슨의 포스트모던 문학적 영향에 중요한 작가"
+    },
+    {
+      "title": "The Haunting of Hill House",
+      "title_ko": "힐 하우스의 유령",
+      "author": "Shirley Jackson",
+      "author_ko": "셜리 잭슨",
+      "publisher": "Elixir",
+      "isbn": "9788954625418",
+      "reason": "2018 Reddit AMA에서 가장 좋아하는 작가로 Shirley Jackson 언급. Jackson의 Gothic 호러와 심리적 긴장감이 앤더슨의 작품 세계와 공명"
+    },
+    {
+      "title": "1984",
+      "title_ko": "1984",
+      "author": "George Orwell",
+      "author_ko": "조지 오웰",
+      "reason": "2018 Reddit AMA에서 가장 좋아하는 작가로 George Orwell 언급. Orwell의 사회 비평과 권력 구조 분석이 앤더슨의 영화적 주제와 연결"
+    },
+    {
+      "title": "The Jungle",
+      "title_ko": "정글",
+      "author": "Upton Sinclair",
+      "author_ko": "업튼 싱클레어",
+      "translator": "채광석",
+      "publisher": "페이퍼로드",
+      "year": "2009",
+      "reason": "Oil!의 저자 Upton Sinclair의 대표작. Oil!은 There Will Be Blood의 원작이며, Sinclair의 사회 비판적 시각이 앤더슨의 작품 세계와 연결"
+    },
+    {
+      "title": "V.",
+      "title_ko": "브이",
+      "author": "Thomas Pynchon",
+      "author_ko": "토머스 핀천",
+      "translator": "설순봉",
+      "publisher": "민음사",
+      "year": "2020",
+      "reason": "앤더슨은 Pynchon의 모든 신간을 집중적으로 읽으며, V.는 The Master(2012) 각본 작업에 영감을 줌"
+    },
+    {
+      "title": "The Crying of Lot 49",
+      "title_ko": "제49호 품목의 경매",
+      "author": "Thomas Pynchon",
+      "author_ko": "토머스 핀천",
+      "translator": "김성곤",
+      "publisher": "민음사",
+      "year": "2007",
+      "reason": "Inherent Vice 원작자 Thomas Pynchon의 대표작. 앤더슨은 Pynchon의 모든 작품을 집중적으로 읽는 것으로 알려짐"
+    },
+    {
+      "title": "Gravity's Rainbow",
+      "title_ko": "중력의 무지개",
+      "author": "Thomas Pynchon",
+      "author_ko": "토머스 핀천",
+      "translator": "이상국",
+      "publisher": "새물결",
+      "year": "2012",
+      "reason": "Thomas Pynchon의 최고 걸작으로 평가받는 작품. 앤더슨이 Inherent Vice를 영화화한 Pynchon의 문학 세계를 대표하는 소설"
+    },
+    {
+      "title": "Libra",
+      "title_ko": "리브라: JFK 암살범에 관한 기록",
+      "author": "Don DeLillo",
+      "author_ko": "돈 드릴로",
+      "translator": "정회성",
+      "publisher": "창비",
+      "year": "2009",
+      "reason": "White Noise 저자 Don DeLillo의 대표작. 역사적 사건과 허구의 경계를 탐구하는 DeLillo의 작품 세계가 앤더슨의 영화적 접근과 공명"
+    },
+    {
+      "title": "We Have Always Lived in the Castle",
+      "title_ko": "우리는 언제나 성에 살았다",
+      "author": "Shirley Jackson",
+      "author_ko": "셜리 잭슨",
+      "translator": "성문영",
+      "publisher": "엘릭시르",
+      "year": "2014",
+      "reason": "앤더슨이 좋아하는 작가 Shirley Jackson의 또 다른 대표작. 고딕 소설의 걸작으로 밀폐된 공간과 심리적 긴장감이 Phantom Thread와 유사"
+    }
+  ],
+  "count": 9,
+  "status": "success",
+  "note": "폴 토마스 앤더슨이 영향을 받았거나 좋아하는 작가들의 작품 중 한국어 번역본이 있는 9권을 선별했습니다.",
+  "not_translated": [
+    {
+      "title": "Inherent Vice",
+      "author": "Thomas Pynchon",
+      "status": "번역본 없음 (영화만 소개됨)"
+    },
+    {
+      "title": "Oil!",
+      "author": "Upton Sinclair",
+      "status": "번역본 없음 (There Will Be Blood 원작)"
+    },
+    {
+      "title": "Great Granny Webster",
+      "author": "Caroline Blackwood",
+      "status": "번역본 없음 (Phantom Thread 영감)"
+    },
+    {
+      "title": "Infinite Jest",
+      "author": "David Foster Wallace",
+      "status": "번역 진행 중 (알마 출판사), 아직 출간 안 됨"
+    },
+    {
+      "title": "A Rage in Harlem",
+      "author": "Chester Himes",
+      "status": "번역본 없음"
+    },
+    {
+      "title": "Appointment in Samarra",
+      "author": "John O'Hara",
+      "status": "번역본 없음"
+    }
+  ]
+}
