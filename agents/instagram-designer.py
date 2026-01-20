@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
 Instagram Designer Agent
-수집된 도서 정보로 인스타그램 이미지 7장 생성
+수집된 도서 정보로 인스타그램 이미지 6장 생성
 
-- 표지/CTA: nanobanana (Gemini API)
+- 표지: nanobanana (Gemini API)
 - 책 소개: frontend-design (HTML/CSS + Playwright)
 """
 
@@ -33,7 +33,7 @@ def load_book_info():
 
 
 def run_nanobanana(command_args):
-    """nanobanana 스크립트 실행 (표지/CTA용)"""
+    """nanobanana 스크립트 실행 (표지용)"""
     cmd = [PYTHON_PATH, NANOBANANA_SCRIPT] + command_args
 
     print(f"  [nanobanana] 실행: {' '.join(cmd[:5])}...")
@@ -125,18 +125,6 @@ def create_book_image(number, book_title, author, summary, cover_url, theme, out
     )
 
 
-def create_cta_image(theme, output_path):
-    """CTA 이미지 생성 (nanobanana)"""
-    return run_nanobanana([
-        "cta",
-        "--main-text", "더 많은 책 추천이 궁금하다면",
-        "--sub-text", "매주 새로운 도서 추천을 받아보세요",
-        "--action", "팔로우하기",
-        "--theme", theme,
-        "--output", output_path
-    ])
-
-
 def save_post_history(celebrity, books, theme, images):
     """포스트 이력 저장"""
     print("\n이력 저장 중...")
@@ -176,7 +164,7 @@ def save_post_history(celebrity, books, theme, images):
 def main():
     print("=" * 60)
     print("Instagram Designer")
-    print("  - 표지/CTA: nanobanana (Gemini API)")
+    print("  - 표지: nanobanana (Gemini API)")
     print("  - 책 소개: frontend-design (HTML/CSS)")
     print("=" * 60)
 
@@ -212,7 +200,7 @@ def main():
     failed_images = []
 
     # 1. 표지 이미지 생성 (nanobanana)
-    print("[1/7] 표지 이미지 생성 중... (nanobanana)")
+    print("[1/6] 표지 이미지 생성 중... (nanobanana)")
     cover_path = os.path.join(output_dir, "instagram_01_cover.png")
     result = create_cover_image(celebrity, theme, cover_path)
 
@@ -238,7 +226,7 @@ def main():
         print(f"\n⚠️ 경고: 알라딘 표지가 있는 책이 {len(valid_books)}권뿐입니다.")
 
     for idx, book in enumerate(valid_books[:5], 1):
-        print(f"\n[{idx + 1}/7] 책 #{idx} 이미지 생성 중... (frontend-design)")
+        print(f"\n[{idx + 1}/6] 책 #{idx} 이미지 생성 중... (frontend-design)")
 
         book_title = book.get('title', f'책 {idx}')
         # 저자에서 번역자 정보 제거 (간결하게)
@@ -267,18 +255,6 @@ def main():
             failed_images.append((f"book{idx}", result.get("message", "알 수 없는 오류")))
             print(f"  실패: {result.get('message')}")
 
-    # 7. CTA 이미지 생성 (nanobanana)
-    print(f"\n[7/7] CTA 이미지 생성 중... (nanobanana)")
-    cta_path = os.path.join(output_dir, "instagram_07_cta.png")
-    result = create_cta_image(theme, cta_path)
-
-    if result.get("status") == "success":
-        created_images.append(cta_path)
-        print(f"  생성 완료: {cta_path}")
-    else:
-        failed_images.append(("cta", result.get("message", "알 수 없는 오류")))
-        print(f"  실패: {result.get('message')}")
-
     # 결과 요약
     print("\n" + "=" * 60)
     print("결과 요약")
@@ -301,7 +277,7 @@ def main():
         save_post_history(celebrity, books, theme, created_images)
 
     return {
-        "status": "success" if len(created_images) == 7 else "partial",
+        "status": "success" if len(created_images) == 6 else "partial",
         "celebrity": celebrity,
         "books_used": len(valid_books),
         "created_images": created_images,
