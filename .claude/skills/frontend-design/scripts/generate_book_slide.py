@@ -10,6 +10,8 @@ import json
 import os
 import sys
 import asyncio
+import base64
+import urllib.request
 from pathlib import Path
 
 # 스크립트 디렉토리
@@ -24,6 +26,35 @@ def load_template():
         return f.read()
 
 
+def download_image_as_base64(url: str) -> str:
+    """이미지를 다운로드하여 base64 data URI로 변환"""
+    try:
+        # User-Agent 헤더 추가 (일부 서버에서 필요)
+        req = urllib.request.Request(url, headers={
+            'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36'
+        })
+        with urllib.request.urlopen(req, timeout=10) as response:
+            image_data = response.read()
+            # Content-Type 확인
+            content_type = response.headers.get('Content-Type', 'image/jpeg')
+            if 'jpeg' in content_type or 'jpg' in content_type:
+                mime_type = 'image/jpeg'
+            elif 'png' in content_type:
+                mime_type = 'image/png'
+            elif 'gif' in content_type:
+                mime_type = 'image/gif'
+            elif 'webp' in content_type:
+                mime_type = 'image/webp'
+            else:
+                mime_type = 'image/jpeg'  # 기본값
+
+            base64_data = base64.b64encode(image_data).decode('utf-8')
+            return f"data:{mime_type};base64,{base64_data}"
+    except Exception as e:
+        print(f"  [경고] 이미지 다운로드 실패: {url} - {e}", file=sys.stderr)
+        return url  # 실패 시 원본 URL 반환
+
+
 def render_template(template: str, data: dict) -> str:
     """템플릿에 데이터 적용"""
     html = template
@@ -31,7 +62,14 @@ def render_template(template: str, data: dict) -> str:
     html = html.replace("{{TITLE}}", data["title"])
     html = html.replace("{{AUTHOR}}", data["author"])
     html = html.replace("{{SUMMARY}}", data["summary"])
-    html = html.replace("{{COVER_URL}}", data["cover_url"])
+
+    # 이미지를 base64로 변환하여 삽입
+    cover_url = data["cover_url"]
+    if cover_url.startswith("http"):
+        print(f"  [이미지 다운로드 중] {cover_url[:60]}...")
+        cover_url = download_image_as_base64(cover_url)
+    html = html.replace("{{COVER_URL}}", cover_url)
+
     html = html.replace("{{THEME}}", data.get("theme", "midnight_gold"))
     return html
 

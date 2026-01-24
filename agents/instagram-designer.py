@@ -228,9 +228,10 @@ def main():
     for idx, book in enumerate(valid_books[:5], 1):
         print(f"\n[{idx + 1}/6] 책 #{idx} 이미지 생성 중... (frontend-design)")
 
-        book_title = book.get('title', f'책 {idx}')
+        # 한국어 제목/저자 우선 사용
+        book_title = book.get('title_ko') or book.get('title', f'책 {idx}')
         # 저자에서 번역자 정보 제거 (간결하게)
-        author_full = book.get('author', '저자 미상')
+        author_full = book.get('author_ko') or book.get('author', '저자 미상')
         author = author_full.split(' (지은이)')[0] if ' (지은이)' in author_full else author_full
 
         # 알라딘 데이터에서 표지 URL 및 요약 추출
@@ -239,7 +240,11 @@ def main():
         # cover200 → cover500 (고해상도)
         if cover_url and 'cover200' in cover_url:
             cover_url = cover_url.replace('cover200', 'cover500')
-        summary = book.get('summary', f'{celebrity}가 추천한 책')
+        # 책 설명: AI 요약 > 알라딘 description > 기본값 순으로 사용
+        summary = book.get('summary') or aladin.get('description') or f'{celebrity}가 추천한 책'
+        # 설명이 너무 길면 60자로 자르기
+        if len(summary) > 60:
+            summary = summary[:57] + '...'
 
         print(f"  제목: {book_title}")
         print(f"  저자: {author}")
